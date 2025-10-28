@@ -1,0 +1,82 @@
+[
+  {
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "genre": "Classic Fiction",
+    "price": 14.99,
+    "stock": 25,
+    "publishedYear": 1960
+  },
+  {
+    "title": "1984",
+    "author": "George Orwell",
+    "genre": "Dystopian Fiction",
+    "price": 13.99,
+    "stock": 0,
+    "publishedYear": 1949
+  },
+  {
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "genre": "Classic Fiction",
+    "price": 12.99,
+    "stock": 18,
+    "publishedYear": 1925
+  },
+  {
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "genre": "Programming",
+    "price": 45.99,
+    "stock": 8,
+    "publishedYear": 2008
+  },
+  {
+    "title": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "genre": "Fantasy",
+    "price": 16.99,
+    "stock": 30,
+    "publishedYear": 1937
+  },
+  {
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "genre": "Romance",
+    "price": 11.99,
+    "stock": 15,
+    "publishedYear": 1813
+  },
+  {
+    "title": "The Catcher in the Rye",
+    "author": "J.D. Salinger",
+    "genre": "Coming-of-age Fiction",
+    "price": 13.50,
+    "stock": 0,
+    "publishedYear": 1951
+  },
+  {
+    "title": "JavaScript: The Good Parts",
+    "author": "Douglas Crockford",
+    "genre": "Programming",
+    "price": 29.99,
+    "stock": 12,
+    "publishedYear": 2008
+  },
+  {
+    "title": "Harry Potter and the Sorcerer's Stone",
+    "author": "J.K. Rowling",
+    "genre": "Fantasy",
+    "price": 18.99,
+    "stock": 50,
+    "publishedYear": 1997
+  },
+  {
+    "title": "The Lord of the Rings",
+    "author": "J.R.R. Tolkien",
+    "genre": "Fantasy",
+    "price": 24.99,
+    "stock": 22,
+    "publishedYear": 1954
+  }
+]
